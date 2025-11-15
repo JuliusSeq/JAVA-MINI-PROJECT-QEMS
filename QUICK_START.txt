@@ -1,0 +1,129 @@
+╔══════════════════════════════════════════════════════════════════════════╗
+║                                                                          ║
+║              QEMS - Quality Education Management System                  ║
+║                      Professional Edition v2.0                           ║
+║                                                                          ║
+╚══════════════════════════════════════════════════════════════════════════╝
+
+QUICK START GUIDE
+=================
+
+📋 PREREQUISITES:
+-----------------
+1. Java JDK 8 or higher installed
+2. MySQL Server 8.0+ installed and running
+3. MySQL Connector/J JAR file (see lib/DOWNLOAD_MYSQL_CONNECTOR.txt)
+
+🚀 SETUP STEPS:
+---------------
+
+STEP 1: Download MySQL Connector
+   → Navigate to lib/ folder
+   → Download: https://repo1.maven.org/maven2/mysql/mysql-connector-java/8.0.33/mysql-connector-java-8.0.33.jar
+   → Place the JAR file in lib/ folder
+
+STEP 2: Setup Database
+   → Open MySQL Workbench or Command Line
+   → Execute: mysql -u root -p < sql/qems_db.sql
+   → Or manually run the SQL script from sql/qems_db.sql
+
+STEP 3: Configure Database Connection
+   → Edit: resources/config/database.properties
+   → Update: db.username and db.password with your MySQL credentials
+
+STEP 4: Run Application
+   
+   Windows:
+   → Double-click run.bat
+   OR
+   → Open Command Prompt in project folder
+   → Run: run.bat
+   
+   Linux/Mac:
+   → Open Terminal in project folder
+   → Run: chmod +x run.sh
+   → Run: ./run.sh
+
+🔐 DEFAULT LOGIN:
+-----------------
+Admin Account:
+   Email: admin@qems.edu
+   Password: Admin@123
+
+📖 DOCUMENTATION:
+-----------------
+→ Full User Guide: docs/USER_GUIDE.md
+→ Developer Guide: docs/DEVELOPER_GUIDE.md
+→ Complete README: README.md
+
+🏗️ INTELLIJ IDEA SETUP:
+------------------------
+1. Open IntelliJ IDEA
+2. File → Open → Select QEMS_Pro folder
+3. Right-click project → Open Module Settings (F4)
+4. Libraries → + → Java → Select lib/mysql-connector-java-8.0.33.jar
+5. Navigate to src/main/SplashScreen.java
+6. Right-click → Run 'SplashScreen.main()'
+
+📦 PROJECT STRUCTURE:
+---------------------
+QEMS_Pro/
+├── src/                    # Java source code
+│   ├── database/          # Database connection
+│   ├── models/            # Data models
+│   ├── controllers/       # Business logic (DAO)
+│   ├── utils/             # Utility classes
+│   └── main/              # Main application & UI
+├── sql/                   # Database schema
+├── lib/                   # External libraries (MySQL Connector)
+├── resources/             # Configuration & resources
+├── docs/                  # Documentation
+├── run.bat                # Windows run script
+└── run.sh                 # Linux/Mac run script
+
+✨ FEATURES:
+------------
+✓ Animated Splash Screen
+✓ User Registration (Student/Faculty)
+✓ Secure Login with Password Recovery
+✓ Role-based Dashboards (Admin/Faculty/Student)
+✓ Student & Faculty Management
+✓ Course Management & Enrollment
+✓ Performance Tracking & Grading
+✓ Feedback System (5-star ratings)
+✓ Reports & Analytics
+✓ Modern Professional UI
+
+🐛 TROUBLESHOOTING:
+-------------------
+
+Issue: "ClassNotFoundException: com.mysql.cj.jdbc.Driver"
+Fix: Ensure MySQL Connector JAR is in lib/ folder and added to classpath
+
+Issue: "Unable to connect to database"
+Fix: Check MySQL is running and credentials in database.properties are correct
+
+Issue: "Compilation failed"
+Fix: Ensure JDK (not just JRE) is installed
+
+📧 SUPPORT:
+-----------
+For issues or questions:
+→ Check docs/USER_GUIDE.md
+→ Check docs/DEVELOPER_GUIDE.md
+→ Email: support@qems.edu
+
+🎯 NEXT STEPS:
+--------------
+1. Login with admin credentials
+2. Create new faculty and student accounts
+3. Add courses and assign to faculty
+4. Explore all modules and features
+5. Customize according to your needs
+
+═══════════════════════════════════════════════════════════════════════════
+
+Thank you for using QEMS!
+Empowering Education Through Technology
+
+© 2024 QEMS Development Team | Version 2.0 Professional Edition

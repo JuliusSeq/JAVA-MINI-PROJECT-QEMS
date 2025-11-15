@@ -1,0 +1,34 @@
+# Compiled class files
+*.class
+bin/
+out/
+target/
+
+# Package Files
+*.jar
+*.war
+*.ear
+
+# IDE specific files
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+*.swp
+*.swo
+*~
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Database configuration (sensitive)
+resources/config/database.properties
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak

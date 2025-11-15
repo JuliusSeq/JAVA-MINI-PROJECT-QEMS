@@ -1,0 +1,30 @@
+MySQL Connector/J JDBC Driver Required
+
+Please download the MySQL Connector/J JAR file and place it in this directory.
+
+Download Link:
+https://dev.mysql.com/downloads/connector/j/
+
+OR
+
+Direct Maven Repository Link:
+https://repo1.maven.org/maven2/mysql/mysql-connector-java/8.0.33/mysql-connector-java-8.0.33.jar
+
+Instructions:
+1. Download mysql-connector-java-8.0.33.jar (or latest version)
+2. Place it in this lib/ folder
+3. The file should be named: mysql-connector-java-8.0.33.jar
+
+Alternative (using Maven):
+If you have Maven installed, the connector will be automatically downloaded.
+
+Alternative (using wget on Linux/Mac):
+wget https://repo1.maven.org/maven2/mysql/mysql-connector-java/8.0.33/mysql-connector-java-8.0.33.jar
+
+Alternative (using curl):
+curl -O https://repo1.maven.org/maven2/mysql/mysql-connector-java/8.0.33/mysql-connector-java-8.0.33.jar
+
+After downloading, your lib folder should contain:
+- mysql-connector-java-8.0.33.jar
+
+The application will not run without this JDBC driver!
